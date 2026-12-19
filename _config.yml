@@ -16,3 +16,12 @@ header_pages:
 
 exclude:
   - README.md
+
+# Minima 2.5's Sass uses @import and global color functions, which Dart Sass
+# deprecates. They come from the theme, so the warnings are silenced here.
+sass:
+  quiet_deps: true
+  silence_deprecations:
+    - import
+    - global-builtin
+    - color-functions
