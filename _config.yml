@@ -1,0 +1,18 @@
+# Site settings. Restart `jekyll serve` after changing this file.
+title: Christopher Horenstein
+email: chris.horenstein@gmail.com
+description: >-
+  Games by Christopher Horenstein, including Santa's Workshop: Elf Rush.
+baseurl: ""
+url: "https://phoenixwright.github.io"
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+
+header_pages:
+  - games/index.md
+
+exclude:
+  - README.md
