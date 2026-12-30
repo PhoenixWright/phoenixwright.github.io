@@ -55,4 +55,4 @@ If a future version adds anything that collects data for us, or sends it anywher
 
 Questions about privacy: <a href="mailto:chris.horenstein@gmail.com">chris.horenstein@gmail.com</a>
 
-© 2026 Christopher Horenstein
+© 2026 Mazeware
